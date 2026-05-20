@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", monospace;
+}
+
+body {
+  background-color: #0a1929;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* NavBar */
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border: 1px solid #2a4a6b;
+  border-radius: 2px;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  color: #e0e0e0;
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+
+.nav-link:hover {
+  color: #4a90e2;
+}
+
+.nav-link.active {
+  color: #4ade80;
+  border: 1px solid #4ade80;
+}
+
+/* Content area */
+.content {
+  padding: 0 0.5rem;
+}
+
+.home-page h1,
+.content-page h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.home-page p,
+.content-page p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: #b0c4d8;
+  margin-bottom: 1rem;
+}
+
+/* Content page specifics */
+.content-page .category {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: #4ade80;
+  border: 1px solid #4ade80;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Back button */
+.back-btn {
+  background-color: transparent;
+  border: 1px solid #2a4a6b;
+  color: #e0e0e0;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.85rem;
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  border-color: #4a90e2;
+  color: #4a90e2;
+}
